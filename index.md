@@ -1,13 +1,12 @@
 ---
 {"publish":true,"title":"Cambridge Maths Notes","description":"Notes from my Cambridge Maths degree: definitions, theorems and proofs, densely linked so you can jump between related ideas.","created":"2025-10-11T02:26:36.961+01:00","cssclasses":""}
 ---
-On this website you will find my notes as I write them throughout my time in Cambridge.
+On this website you will find my notes as I took them throughout my time in Cambridge and beyond.
 
 >[!danger] Disclaimer
->No content presented on this website is official. It is not endorsed by the University of Cambridge, the Maths Faculty, or any of the Lecturers.
->It is not an accurate representation of what was lectured or what is examined.
->While some notes were taken during lectures, a big part was created after lectures or during revision and heavily modified to suit my needs. In particular, all errors are my own.
->You should also assume that no single course presented here is [[Complete]]. 
+>The notes on this website are in no way official.
+>They were taken by me, sometimes during lectures, sometimes during revision, and sometimes just for fun.
+>As such, most courses presented here are not [[Complete]], and don't necessarily represent what was lectured despite them being organised by course.
 ## why?
 I found that written notes are useless for me because I never look at them.
 I also found large PDF style notes inconvenient for finding specific things.
@@ -16,7 +15,7 @@ That said, my main goals were:
 2) having a wikilink whenever a maths concept appears in text
 3) keeping myself entertained during lectures while i struggle with latex and plugins
 
-I have (so far) failed at (1), tried at (2), and sometimes succeeded at (3).
+I've had varying degrees of success with these goals, but I'm still looking to expand various areas here.
 Either way, this database might be useful for some of you. 
 
 >[!tip] Navigation
@@ -25,10 +24,9 @@ Either way, this database might be useful for some of you.
 
 >[!info] The "Click me!" button
 >There is way too many files for me to check if the markdown, mathjax, tikzjax and everything else is rendering correctly. If you find that some page looks weird, click the button and I will check it out. 
->Two main issues that I know of are weird indenting after a list, and display math messing up the whole page.
+>Two main issues that I know of are weird indenting after a list, and display math messing up the whole page, so please click the button if you see this.
+>For more serious issues raise one on [GitHub](https://github.com/yarohtar/maths-notes/issues)
 
->[!warning] Another word of warning
->Some courses are quite detailed, while others look like they have been frantically put together just before exams (because they were :p). I sometimes go back and reorganize stuff - if you want to see a specific course redone, let me know.
 ## Part IA
 [[Algebra/Group Theory/Group Theory|Group Theory]] (taken from [[Algebra/Groups, Rings and Modules|Groups, Rings and Modules]])
 some [[Algebra/Vector Spaces/Vectors and Matrices|Vectors and Matrices]]
@@ -88,6 +86,5 @@ Some of [[Combinatorics/Graphs/Graph Theory|Graph Theory]]
              - which is a fork of Jim Fowler's [TikzJax](https://github.com/kisonecat/tikzjax)
                 - which itself uses Jim Fowler's [web2js](https://github.com/kisonecat/web2js) and [dvi2html](https://github.com/kisonecat/dvi2html)   
 
-## Contributions?
-If you want to add your own stuff on here, or fix some of my old notes, let me know and we'll see what we can do. Setting this up might take some commitment, but I want the website to cover as much as possible, and would be happy to do it.
+## Contributions
 
