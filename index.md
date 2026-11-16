@@ -83,7 +83,7 @@ Some of [[Combinatorics/Graphs/Graph Theory|Graph Theory]]
 
 - If you want to view them in the app, you can find the setup guide in [yarohtar/cam-maths-notes-obsidian](https://github.com/yarohtar/cam-maths-notes-obsidian)   
 
-- This website was created using Jacky Zhao's [Quartz](https://quartz.jzhao.xyz/)   
+- This website was generated using Jacky Zhao's [Quartz](https://quartz.jzhao.xyz/)   
 
 - The commutative diagrams are rendered using [benrbray/tikzjax](https://github.com/benrbray/tikzjax)
     - which is a fork of [artisticat1/tikzjax](https://github.com/artisticat1/tikzjax/tree/ba892f23a2d280d018681a4f88b39f5a8648c7c7) 
