@@ -6,7 +6,11 @@ On this website you will find my notes as I took them throughout my time in Camb
 >[!danger] Disclaimer
 >The notes on this website are in no way official.
 >They were taken by me, sometimes during lectures, sometimes during revision, and sometimes just for fun.
->As such, most courses presented here are not [[Complete]], and don't necessarily represent what was lectured despite them being organised by course.
+>As such, most courses presented here are not [[Complete]], and don't necessarily represent what was lectured. 
+
+>[!info] AI
+>No LLMs were used to write any of the notes. 
+>AI is used to maintain the server, plugins, some styling, and some diagrams (though most of that was also done by hand).
 ## why?
 I found that written notes are useless for me because I never look at them.
 I also found large PDF style notes inconvenient for finding specific things.
@@ -15,11 +19,12 @@ That said, my main goals were:
 2) having a wikilink whenever a maths concept appears in text
 3) keeping myself entertained during lectures while i struggle with latex and plugins
 
-I've had varying degrees of success with these goals, but I'm still looking to expand various areas here.
+I've had varying degrees of success with these goals, but I'm still looking to write more.
 Either way, this database might be useful for some of you. 
 
 >[!tip] Navigation
->Most of the time you should use the search bar (`Ctrl`+`K`) to find the note you need. To find related notes, look for the links in the text and the list of backlinks. 
+>Most of the time you should use the search bar (`Ctrl`+`K`) to find the note you need. 
+>To find related notes, look for the links in the text and the list of backlinks. 
 >You can also click on the graph view and see all the connections - it's kinda fun.
 
 >[!info] The "Click me!" button
@@ -87,4 +92,4 @@ Some of [[Combinatorics/Graphs/Graph Theory|Graph Theory]]
                 - which itself uses Jim Fowler's [web2js](https://github.com/kisonecat/web2js) and [dvi2html](https://github.com/kisonecat/dvi2html)   
 
 ## Contributions
-
+You are welcome to add a [PR](https://github.com/yarohtar/cam-maths-notes-obsidian/pulls)
