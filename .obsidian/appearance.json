@@ -3,5 +3,6 @@
   "baseFontSize": 22,
   "enabledCssSnippets": [
     "tikz-svg-scaling"
-  ]
+  ],
+  "showRibbon": true
 }
