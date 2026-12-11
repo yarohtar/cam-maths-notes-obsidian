@@ -9,7 +9,7 @@ The lecture notes were created in Obsidian (https://obsidian.md/).
 The guide on how to view them in app is below. 
 
 If you don't want to view them in app, you can also browse them on:
-https://yarohtar.github.io/maths-notes/
+https://maths.iammerlin.fyi
 
 
 # Courses that exist currently
@@ -131,3 +131,5 @@ In the top-left (or bottom right button on phone) there is an Open graph view bu
 Another useful feature is CTRL+P and search for "links". You'll have some commands that show you outgoing links and backlinks to the current file.
 
 
+
+See [LICENSE.md](LICENSE.md): the notes are all rights reserved, and may not be used for AI training or text and data mining.
