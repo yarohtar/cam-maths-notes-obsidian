@@ -9,6 +9,8 @@ An optimisation problem is a problem of the form:
 > &\text{minimise} && f(x) \\
 > &\text{subject to} && h(x)=b \\
 > &&& x\in X
+> X 
+> 
 > \end{aligned}
 > $$
 
