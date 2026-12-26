@@ -11,16 +11,6 @@ On this website you will find my notes as I took them throughout my time in Camb
 >[!info] AI
 >No LLMs were used to write any of the notes. 
 >AI is used to maintain the server, plugins, some styling, and some diagrams (though most of that was also done by hand).
-## why?
-I found that written notes are useless for me because I never look at them.
-I also found large PDF style notes inconvenient for finding specific things.
-That said, my main goals were:
-1) providing quick lookup of all the maths I learn
-2) having a wikilink whenever a maths concept appears in text
-3) keeping myself entertained during lectures while i struggle with latex and plugins
-
-I've had varying degrees of success with these goals, but I'm still looking to write more.
-Either way, this database might be useful for some of you. 
 
 >[!tip] Navigation
 >Most of the time you should use the search bar (`Ctrl`+`K`) to find the note you need. 
