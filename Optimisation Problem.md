@@ -1,6 +1,16 @@
 Let $f:\mathbb{R}^{n}\to \mathbb{R}$, $X\subseteq \mathbb{R}^{n}$, $h:X\to \mathbb{R}^{m}$ and $b\in \mathbb{R}^{m}$.
 An optimisation problem is a problem of the form:
-	minimize $f(x)$ subject to $x\in X$ and $h(x)=b$
+
+
+
+> [!problem]
+> $$
+> \begin{aligned}
+> &\text{minimise} && f(x) \\
+> &\text{subject to} && h(x)=b \\
+> &&& x\in X
+> \end{aligned}
+> $$
 
 Minimize functions $f:\mathbb{R}^n\rightarrow \mathbb{R}$
 subject to $h(x)=b$ where $x \in X$
