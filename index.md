@@ -30,7 +30,7 @@ some [[Algebra/Vector Spaces/Vectors and Matrices|Vectors and Matrices]]
 See also [[Algebraic Methods in Combinatorics]] for some fun
 
 ## Part IB
-[[Numerical/Optimisation|Optimisation]]
+[[Numerical/Optimisation/index|Optimisation]]
 [[Calculus/Variational principles|Variational Principles]]
 Some of [[Calculus/Methods|Methods]]
 [[Analysis/Analysis and Topology|Analysis and Topology]]

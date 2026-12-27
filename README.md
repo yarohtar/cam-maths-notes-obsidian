@@ -19,7 +19,7 @@ https://maths.iammerlin.fyi
 [[Vector Space]]
 ## Part IB
 Some of [[Methods]]
-[[Optimisation]]
+[[Numerical/Optimisation/index]]
 [[Variational principles]]
 [[Analysis and Topology]]
 [[Quantum mechanics]]

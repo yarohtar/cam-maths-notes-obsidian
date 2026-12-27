@@ -4,11 +4,11 @@
 [[Lagrange multipliers]]
 [[The Necessity Theorem]]
 [[Dual Problem]]
-[[Complimentary Slackness]]
+[[Complimentary slackness]]
 [[Economist perspective]] (not important)
-[[Linear Program]]
-[[Dual Problem in Linear Programs]] (most important lemma)
-[[Optimality Condition in Linear Programming]]
+[[Linear program]]
+[[Dual problem in linear programs]] (most important lemma)
+[[Optimality condition in Linear Programming]]
 [[Simplex method]]
 [[Two-person Zero-sum Games]]
 [[The Maximal Flow Problem]]

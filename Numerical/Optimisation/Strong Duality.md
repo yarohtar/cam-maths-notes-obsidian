@@ -12,4 +12,4 @@ for some feasible $x^{*}$ and $\lambda ^{*}\in \Lambda$
 
 Note that by [[Weak Duality]], this is optimal for both problems.
 ## Theorem
-Strong duality holds for any [[Linear Program]].
+Strong duality holds for any [[Linear program]].

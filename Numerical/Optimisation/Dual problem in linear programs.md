@@ -17,21 +17,21 @@ So the dual problem is:
 " Maximize $\lambda^Tb$ over $\lambda$ subject to $\lambda^TA\leq c^T$ "
 where $\lambda \in \mathbb{R}^{m}$.
 
-Note that this is a [[Linear Program]] in [[Forms of linear programs#General form|General Form]].
+Note that this is a [[Linear program]] in [[Forms of linear programs#General form|General Form]].
 
 If we try to find the dual problem of the dual problem, 
 we should end up with the primal problem. 
 
 ## Lemma
-In a [[Linear Program]] and its [[Dual Problem]] (as above)
+In a [[Linear program]] and its [[Dual Problem]] (as above)
 Let $x$ be primal feasible,
 and let $\lambda$ be dual feasible
 
 Then $x$ and $\lambda$ are optimal 
 if and only if 
-[[Complimentary Slackness]] holds.
+[[Complimentary slackness]] holds.
 ### Proof
-[[Complimentary Slackness]] is equivalent to:
+[[Complimentary slackness]] is equivalent to:
 $$
 (c^T-\lambda^TA)x=0
 $$
@@ -42,7 +42,7 @@ $$
 c^{T}x-\lambda^{T}b=0
 $$
 Then substitute $b=Ax$ to find $(c^{T}-\lambda^{T}A)x=0$ 
-Hence [[Complimentary Slackness]] holds.
+Hence [[Complimentary slackness]] holds.
 #### $\impliedby$
 Let $x$ be primal feasible, and $\lambda$ dual feasible
 and suppose $(c^{T}-\lambda^{T}A)x=0$

@@ -1,4 +1,4 @@
-Consider the [[Linear Program]]:
+Consider the [[Linear program]]:
 " Minimize $(c^T\quad 0^T)x$ over $x\in \mathbb{R}^{n}$, $x\geq 0$ subject to $(A\quad I)x=b$ "
 where $I$ is an $m\times m$ identity matrix
 $A$ is an $m\times(n-m)$ matrix
@@ -9,7 +9,7 @@ It has a [[Basis]] $B=\{ n-m+1, \dots, n \}$
 The corresponding columns in $(A\quad I)$ is the matrix $I$
 Thus $x$ is a [[Basic Solution]] and $x\geq 0$ so $x$ is a [[Basic Feasible Solution]].
 
-Now apply the [[Optimality Condition in Linear Programming]]
+Now apply the [[Optimality condition in Linear Programming]]
 which simplifies to:
 $x$ is optimal
 if and only if

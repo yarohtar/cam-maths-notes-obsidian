@@ -8,7 +8,7 @@ $$
 the largest possible 
 (where $(A^Tp)_j$ is the expected payoff for Player1 given that Player2 plays $j$).
 
-Introduce $e=(1 \quad \dots \quad1)^T$ and reframe this into a [[Linear Program]]:
+Introduce $e=(1 \quad \dots \quad1)^T$ and reframe this into a [[Linear program]]:
 " Maximise $v$ subject to $A^Tp\geq ve$, $p\geq 0$, $e^Tp=1$. "
 
 The [[Numerical/Lagrangian|Lagrangian]] is 
@@ -25,7 +25,7 @@ Now the dual problem is:
 Note that this is exactly the problem of finding the optimal strategy for Player2.
 
 Suppose we have optimal strategies $p$ and $q$.
-[[Complimentary Slackness]] for $p$ gives:
+[[Complimentary slackness]] for $p$ gives:
 $$q^TA^Tp-we^Tp=0,\quad\text{i.e.}\quad q^TA^Tp=w$$
 Also in an optimal strategy $w=v$ (by [[Strong Duality]]). 
 Hence, we arrive at the following theorem:
@@ -34,10 +34,10 @@ Suppose $p$ and $q$ are strategies for Player1 and Player2 respectively,
 and $v$ is a value satisfying:
 - $A^Tp\geq ve$ primal feasible
 - $Aq\leq ve$ dual feasible
-- $v=q^TA^Tp$ [[Complimentary Slackness]]
+- $v=q^TA^Tp$ [[Complimentary slackness]]
 Then these are all optimal, and $v$ is the value of the problem.
 ### Proof
-See [[Dual Problem in Linear Programs#Lemma]].
+See [[Dual problem in linear programs#Lemma]].
 
 ## Sidenote
 If strategies $p=e_i$ and $q=e_j$ are optimal 
