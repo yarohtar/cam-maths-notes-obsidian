@@ -1,3 +1,5 @@
+Let $X$ be a [[Vector Space]] over a [[Field]] $F$.
+
 Given a real or complex [[Vector Space]] $X$, 
 an inner product on $X$ is a function $(\cdot,\cdot):X\times X\to \mathbb{C}$ (or $\mathbb{R}$) such that:
 1. $(\lambda x+\mu y,z)=\lambda(x,z)+\mu(y,z)$
