@@ -1,8 +1,29 @@
-Suppose we are minimizing a function $f(x)$ subject to $g(x)=0$. 
-This can (sometimes) be done by instead minimizing the function:
+Consider the [[Optimisation Problem]]
+> [!problem]
+> $$
+> \begin{aligned}
+>
+&\text{minimise} && f(x) \\
+> &\text{subject to} && g(x)=0  \\
+>  &  &  & x\in X
+> \end{aligned}
+> $$
+
+This can (sometimes) be done by instead minimizing the [[Numerical/Lagrangian|Lagrangian]]:
 $$
 L(x,\lambda)= f(x) -\lambda g(x)
 $$
+
+> [!problem]
+> $$
+> \begin{aligned}
+>
+&\text{minimise} && L(x,\lambda) \\
+> &\text{subject to} && x\in X \\
+>  &  &  & \lambda \in \mathbb{R}^{m}
+> \end{aligned}
+> $$
+
 Note that the partial derivative in $\lambda$ will give us the condition $g(x)=0$, 
 so we just need to solve ${\partial L\over \partial x}=0$ and $g(x)=0$. 
 [[Lagrange Multipliers for Functionals]]

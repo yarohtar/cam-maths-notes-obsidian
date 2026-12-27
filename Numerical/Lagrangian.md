@@ -1,4 +1,5 @@
-Let $V$ be a [[Vector Space]] over a [[Field]] $F$ and $X\subseteq V$.
+Let $F$ be either $\mathbb{R}$ or $\mathbb{C}$.
+Let $V$ be a [[Vector Space]] over $F$ and $X\subseteq V$.
 Let also $W$ be an [[Inner Product Space]] over $F$.
 Let $f:X\to F$ and $g:X\to W$. 
 Then we define the Lagrangian for $f$ and $g$ as:
