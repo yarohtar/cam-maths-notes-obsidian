@@ -12,19 +12,8 @@ An optimisation problem is a problem of the form:
 
 [[Functional Constraint]]
 [[Regional Constraint]]
-[[Feasible Set]]
-We refer to $h(x)=b$ as the functional constraint, 
-while we refer to $x\in X$ as the regional constraint.
-
-We will write
-$$
-X(b)=\{ x\in X:h(x)=b \}
-$$
-and call it the feasible set. 
-
-
-"$h(x)=b$" is functional constraint
-$x \in X$ regional constraint
+[[Feasible]]
+[[Optimal]]
 
 If $x^*$ s.t. $f(x^*)\leq f(x)$ for all $x \in X(b)=\{x : h(x)=b, x \in X\}$
 $x^*$ is called optimal

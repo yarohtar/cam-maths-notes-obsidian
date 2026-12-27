@@ -9,4 +9,4 @@ In an [[Optimisation Problem]]:
 > \end{aligned}
 > $$
 
-
+we call $h(x)=b$ the functional constraint.
