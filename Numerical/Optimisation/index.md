@@ -1,6 +1,5 @@
 [[Optimisation Problem]]
 [[Convex optimisation]]
-[[Barrier method]]
 [[Lagrange multipliers]]
 [[The Necessity Theorem]]
 [[Dual Problem]]

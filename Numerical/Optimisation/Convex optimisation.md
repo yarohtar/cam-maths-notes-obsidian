@@ -1,4 +1,3 @@
-## Definitions
 [[Convex Set]]
 [[Convex Function]]
 

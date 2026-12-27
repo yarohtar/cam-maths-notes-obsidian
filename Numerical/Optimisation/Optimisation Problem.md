@@ -26,4 +26,3 @@ where the [[Regional Constraint]] is now
 $$
 (x,s)\in \{ (x,s):x\in X \land s\geq 0 \} \subseteq \mathbb{R}^{2n}
 $$
-$x=(x_1,x_2\dots x_n)^T$, the coordinates of $x$ are called decision variables.
