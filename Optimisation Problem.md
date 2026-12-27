@@ -1,22 +1,15 @@
 Let $f:\mathbb{R}^{n}\to \mathbb{R}$, $X\subseteq \mathbb{R}^{n}$, $h:X\to \mathbb{R}^{m}$ and $b\in \mathbb{R}^{m}$.
 An optimisation problem is a problem of the form:
-
-
-
 > [!problem]
 > $$
 > \begin{align}
 > &\text{minimise} && f(x) \\
 > &\text{subject to} && h(x)=b \\
 > &&& x\in X
-> X 
 > \end{align}
 > $$
 
-Minimize functions $f:\mathbb{R}^n\rightarrow \mathbb{R}$
-subject to $h(x)=b$ where $x \in X$
 
-$f$ is objective function
 
 "$h(x)=b$" is functional constraint
 $x \in X$ regional constraint
