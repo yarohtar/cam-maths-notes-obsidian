@@ -13,21 +13,19 @@ This can (sometimes) be done by instead minimizing the [[Numerical/Lagrangian|La
 $$
 L(x,\lambda)= f(x) -\lambda g(x)
 $$
-
+More precisely, by solving:
 > [!problem]
 > $$
 > \begin{aligned}
 >
 &\text{minimise} && L(x,\lambda) \\
 > &\text{subject to} && x\in X \\
->  &  &  & \lambda \in \mathbb{R}^{m}
+>  &  &  & \lambda \in \Lambda
 > \end{aligned}
 > $$
 
-Note that the partial derivative in $\lambda$ will give us the condition $g(x)=0$, 
-so we just need to solve ${\partial L\over \partial x}=0$ and $g(x)=0$. 
+where $\Lambda \subseteq \mathbb{R}^{m}$ is the set of [[Feasible Lagrange Multipliers]].
 [[Lagrange Multipliers for Functionals]]
-
 # General method
 We are minimizing $f(x)$ subject to $x\in X$ and $g(x)\leq b$. 
 The following method works as long as we have [[The Necessity Theorem]].
