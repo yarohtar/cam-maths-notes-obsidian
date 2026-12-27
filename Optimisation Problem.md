@@ -2,13 +2,25 @@ Let $f:\mathbb{R}^{n}\to \mathbb{R}$, $X\subseteq \mathbb{R}^{n}$, $h:X\to \math
 An optimisation problem is a problem of the form:
 > [!problem]
 > $$
-> \begin{align}
-> &\text{minimise} && f(x) \\
+> \begin{aligned}
+>
+&\text{minimise} && f(x) \\
 > &\text{subject to} && h(x)=b \\
-> &&& x\in X
-> \end{align}
+>  &  &  & x\in X 
+> \end{aligned}
 > $$
 
+[[Functional Constraint]]
+[[Regional Constraint]]
+[[Feasible Set]]
+We refer to $h(x)=b$ as the functional constraint, 
+while we refer to $x\in X$ as the regional constraint.
+
+We will write
+$$
+X(b)=\{ x\in X:h(x)=b \}
+$$
+and call it the feasible set. 
 
 
 "$h(x)=b$" is functional constraint
