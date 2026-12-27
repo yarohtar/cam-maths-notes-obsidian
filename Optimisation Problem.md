@@ -5,13 +5,12 @@ An optimisation problem is a problem of the form:
 
 > [!problem]
 > $$
-> \begin{aligned}
+> \begin{align}
 > &\text{minimise} && f(x) \\
 > &\text{subject to} && h(x)=b \\
 > &&& x\in X
 > X 
-> 
-> \end{aligned}
+> \end{align}
 > $$
 
 Minimize functions $f:\mathbb{R}^n\rightarrow \mathbb{R}$
