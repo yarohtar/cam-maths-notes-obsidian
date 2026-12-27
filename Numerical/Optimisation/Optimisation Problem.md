@@ -12,17 +12,18 @@ An optimisation problem is a problem of the form:
 
 [[Functional Constraint]]
 [[Regional Constraint]]
+[[Decision Variables]]
 [[Feasible]]
 [[Optimal]]
+[[Optimal Cost]]
 
-If $x^*$ s.t. $f(x^*)\leq f(x)$ for all $x \in X(b)=\{x : h(x)=b, x \in X\}$
-$x^*$ is called optimal
-$f(x^*)$ is the optimal cost
-
-$X(b)$ is called feasible set
-
-If $X(b)$ is not empty then the problem is feasible
-
-$h(x)\leq b$ is the same as $h(x)+s=b$ where $s\geq 0$
-
+### Note
+We can encode a constraint of the form $h(x)\leq b$ as
+$$
+h(x)+s=b
+$$
+where the [[Regional Constraint]] is now
+$$
+(x,s)\in \{ (x,s):x\in X \land s\geq 0 \} \subseteq \mathbb{R}^{2n}
+$$
 $x=(x_1,x_2\dots x_n)^T$, the coordinates of $x$ are called decision variables.
